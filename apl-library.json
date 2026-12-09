@@ -1,20 +1,20 @@
 {
-  "name": "mo_dots",
-  "package": "mo-dots",
-  "version": "1.0.0",
-  "title": "مكتبة mo_dots — مكتبة mo_dots للغة APL للغة APL",
-  "description": "مكتبة mo_dots للغة APL. كلمات عربية للغة APL تلف حزمة mo_dots.",
-  "entry": "mo_dots_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mo-dots"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mo_dots"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mo_dots"
+ "name": "mo_dots",
+ "package": "mo-dots",
+ "version": "1.0.0",
+ "title": "مكتبة mo_dots للغة APL",
+ "description": "مكتبة mo_dots للغة APL. كلمات عربية للغة APL تلف حزمة mo_dots.",
+ "entry": "mo_dots_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mo-dots"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mo_dots"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mo_dots"
 }
